@@ -30,5 +30,5 @@ Team Profile page holds all exposed information about a team unit. It consists o
 - Bench section
 - Active line-up section
 
-<a href="https://ibb.co/JCWPZvB"><img src="https://i.ibb.co/JCWPZvB/Team-strats.png" alt="Team-strats" border="0"></a>
+<a href="https://ibb.co/JCWPZvB"><img src="https://i.ibb.co/XVfTH72/Team-strats.png" alt="Team-strats" border="0"></a>
 
