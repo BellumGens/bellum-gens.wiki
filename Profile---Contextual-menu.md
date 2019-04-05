@@ -1,3 +1,8 @@
+| Version   | User            | Date              | Notes                   |
+| --------: | --------------- | ----------------- | ----------------------- |
+| 0.1       | Danail Marinov  | Apr 05, 2019      | Profile settings          |
+
+
 The profile contextual menu includes two tabs for switching between Profile and Preferences.
 
 ### Profile tab:
