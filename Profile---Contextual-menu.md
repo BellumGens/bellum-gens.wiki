@@ -1,4 +1,3 @@
-# Profile - Contextual menu
 The profile contextual menu includes two tabs for switching between Profile and Preferences.
 
 ### Profile tab:
