@@ -6,7 +6,7 @@
 The profile contextual menu includes two tabs for switching between Profile and Preferences.
 
 ### Profile tab:
-<a href="https://ibb.co/5cHVW9V"><img src="https://i.ibb.co/5cHVW9V/Profile-edit.png" alt="Profile-edit" border="0"></a>
+<a href="https://ibb.co/P613LrX"><img src="https://i.ibb.co/W2BqhH8/Profile-edit.png" alt="Profile-edit" border="0"></a>
 
 
 
